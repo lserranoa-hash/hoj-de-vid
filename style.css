@@ -1,0 +1,72 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #000000;
+    color: #fffcfc;
+    margin: 0;
+    padding: 0;
+}
+header {
+    background: #353434;
+    color: white;
+    text-align:center ;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+nav ul li a:hover {
+    text-decoration: underline;
+}
+main {
+    margin: 40px auto 20px auto;
+    background: rgb(0, 0, 0);
+    border-radius: 8px;
+    padding: 30px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+.perfil {
+    width: 200px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    margin-bottom: 20px;
+}
+footer {
+    background: #565656;;
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+    bottom: 0;
+    width: 100%;
+}
+form input, form textarea {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    font-size: 1em;
+}
+form button {
+    background: #005fa3;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-size: 1em;
+    cursor: pointer;
+}
+form button:hover {
+    background: #003f73;
+}
